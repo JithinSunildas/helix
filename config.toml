@@ -1,0 +1,37 @@
+theme = "kanagawa"
+
+[editor]
+soft-wrap.enable = true
+auto-pairs = true
+line-number = "relative"
+mouse = false
+
+[editor.cursor-shape]
+normal = "block"
+insert = "bar"
+select = "underline"
+
+[editor.indent-guides]
+render = true
+skip-levels = 1 
+
+[editor.file-picker]
+hidden = false
+
+[keys.normal]
+space.B = ":echo %sh{git blame -L %{cursor_line},+1 %{buffer_name}}"
+" " = {" " = "buffer_picker"}
+C-backspace = "delete_word_backward"
+C-del = "delete_word_forward"
+D = "kill_to_line_end"
+S = "kill_to_line_start"
+
+[keys.insert]
+A-k = "move_line_up"
+A-j = "move_line_down"
+A-l = "move_char_right"
+A-h = "move_char_left"
+C-backspace = "delete_word_backward"
+C-del = "delete_word_forward"
+C-h = "kill_to_line_start"
+C-l = "kill_to_line_end"
